@@ -61,6 +61,6 @@ npm run build
 
 运行完整业务需要 MySQL、Redis、MinIO、RocketMQ、Canal 和 Elasticsearch。环境变量参考 [.env.example](.env.example)，部署及数据库脚本见 [deploy/site/README.md](deploy/site/README.md)。部分 Java 包名、数据库名和环境变量仍保留上游的 tianmu 标识，以兼容现有代码与数据。
 
-## 来源与许可
+## 许可
 
-本项目基于 [MIT License](LICENSE) 开源。项目基于 [EchoFrame（原 Tianmu）](https://github.com/blackirlsama/EchoFrame) 的开源代码进行功能改造，保留原项目的版权声明与 [NOTICE](NOTICE)；第三方组件各自遵循其许可，说明见 [docs/THIRD_PARTY.md](docs/THIRD_PARTY.md)。
+本项目基于 [MIT License](LICENSE) 开源。版权声明见 [LICENSE](LICENSE) 和 [NOTICE](NOTICE)；第三方组件各自遵循其许可，说明见 [docs/THIRD_PARTY.md](docs/THIRD_PARTY.md)。
