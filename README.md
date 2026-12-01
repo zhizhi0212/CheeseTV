@@ -63,4 +63,4 @@ npm run build
 
 ## 来源与许可
 
-本项目基于 [EchoFrame（原 Tianmu）](https://github.com/blackirlsama/EchoFrame) 的开源代码进行功能改造。仓库保留原项目的 [MIT LICENSE](LICENSE) 与 [NOTICE](NOTICE)；第三方组件说明见 [docs/THIRD_PARTY.md](docs/THIRD_PARTY.md)。
+本项目基于 [MIT License](LICENSE) 开源。项目基于 [EchoFrame（原 Tianmu）](https://github.com/blackirlsama/EchoFrame) 的开源代码进行功能改造，保留原项目的版权声明与 [NOTICE](NOTICE)；第三方组件各自遵循其许可，说明见 [docs/THIRD_PARTY.md](docs/THIRD_PARTY.md)。
